@@ -1,0 +1,7 @@
+export const SUPPLIER_TAB_KEYS = {
+  INVITATION: 1,
+  DOCUMENTS: 2,
+  MESSAGES: 3,
+  PROPOSAL: 4,
+  RE_PROPOSAL: 5,
+};
